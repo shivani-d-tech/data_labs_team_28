@@ -1,4 +1,14 @@
-# data_labs_team_28
+# Data Labs: Team 28
+
+## Proposed Research Questions
+**Can explainable machine learning identify environmental conditions associated with respiratory-related emergency department attendance surges and provide actionable early warning for healthcare services?**
+
+## Dataset Information and Citations
+
+**Acute Respiratory Infections ED Attendances Data:**
+UK Health Security Agency. UKHSA Dashboard API: Acute respiratory infection syndromic emergency department counts by day [Internet]. London: UK Health Security Agency; [cited 2026 Nov 24]. Available from: https://api.ukhsa-dashboard.data.gov.uk/
+
+
 
 ## London monthly admissions study
 
