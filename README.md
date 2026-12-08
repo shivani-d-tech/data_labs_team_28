@@ -6,6 +6,8 @@
 OR
  **To what extent can syndromic surveillance, pathogen surveillance and historical attendance data predict acute respiratory infection (ARI) emergency department attendances?**
 
+ **How accurately can we estimate daily A&E attendances for acute respiratory infections in England using recent attendance patterns, NHS 111 calls and respiratory virus surveillance data?**
+
 ## Datasets
 
 1. Health
