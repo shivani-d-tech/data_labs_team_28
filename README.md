@@ -3,6 +3,9 @@
 ## Proposed Research Question
 **Can explainable machine learning identify environmental conditions associated with respiratory-infection related emergency department attendance surges?**
 
+OR
+ **To what extent can syndromic surveillance, pathogen surveillance and historical attendance data predict acute respiratory infection (ARI) emergency department attendances?**
+
 ## Datasets
 
 1. Health
