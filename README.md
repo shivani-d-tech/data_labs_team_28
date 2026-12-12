@@ -85,6 +85,10 @@ Key findings:
 * Respiratory virus surveillance provided additional predictive value.
 * Ridge Regression outperformed Random Forest, LightGBM and XGBoost.
 
+## AI Declaration
+
+AI tools were used throughout this project to support coding, analysis, interpretation, and documentation. All outputs were reviewed and validated by the author.
+
 ## Disclaimer
 
 This project was conducted for research and educational purposes. Results should not be interpreted as operational NHS forecasting outputs without further validation and deployment considerations.
