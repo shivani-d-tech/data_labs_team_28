@@ -68,9 +68,7 @@ Calendar data used to identify public holidays.
 **Source:**
 https://www.api.gov.uk/gds/bank-holidays/
 
-## Methodology
-
-### Feature Engineering
+## Feature Engineering
 Features included:
 * Attendance lag variables (1, 7, 14 and 28 days)
 * Rolling averages of attendances
