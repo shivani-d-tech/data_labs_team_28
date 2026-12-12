@@ -86,3 +86,7 @@ Key findings:
 * NHS 111 ARI calls provided the largest improvement beyond attendance history.
 * Respiratory virus surveillance provided additional predictive value.
 * Ridge Regression outperformed Random Forest, LightGBM and XGBoost.
+
+## Disclaimer
+
+This project was conducted for research and educational purposes. Results should not be interpreted as operational NHS forecasting outputs without further validation and deployment considerations.
