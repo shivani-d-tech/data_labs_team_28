@@ -87,7 +87,7 @@ Key findings:
 
 ## AI Declaration
 
-AI tools were used throughout this project to support coding, analysis, interpretation, and documentation. All outputs were reviewed and validated by the author.
+AI tools (ChatGPT, CoPilot, and Claude) were used throughout this project to support coding, analysis, interpretation, and documentation. All outputs were reviewed and validated by the author.
 
 ## Disclaimer
 
