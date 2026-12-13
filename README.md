@@ -80,10 +80,9 @@ Features included:
 The final Ridge Regression model achieved the strongest overall performance.
 
 Key findings:
-* Historical ARI attendances were the strongest predictors of future demand.
-* NHS 111 ARI calls provided the largest improvement beyond attendance history.
-* Respiratory virus surveillance provided additional predictive value.
-* Ridge Regression outperformed Random Forest, LightGBM and XGBoost.
+* Yesterday's attendances and the 7-day average were the 2 strongest predictors of next-day demand.
+* Adding NHS 111 calls, virus positivity, weather, pollution or bank holidays did not improve errors
+* Ridge Regression (MAE 19.4) outperformed Random Forest (21.3) and Gradient Boosting (21.0), with same inputs.
 
 ## AI Declaration
 
